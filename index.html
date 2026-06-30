@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>سیستم فروش حرفه ای</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+
+<div id="home" class="box">
+
+
+<h1>🔥 سیستم فروش حرفه‌ای</h1>
+
+
+<button onclick="openVisitor()">
+
+👤 ورود ویزیتور
+
+</button>
+
+
+<button onclick="openAdmin()">
+
+👑 ورود مدیر
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div id="visitorPage" class="box hidden">
+
+
+<button onclick="back()">⬅ برگشت</button>
+
+
+<h2>👤 پنل ویزیتور</h2>
+
+
+<input id="vName" placeholder="نام کاربری">
+
+
+<input id="vPass" placeholder="رمز">
+
+
+<button onclick="loginVisitor()">
+
+ورود
+
+</button>
+
+
+
+
+
+<div id="visitorProfile" class="card hidden">
+
+
+<img id="profileImg">
+
+
+<h3 id="visitorName"></h3>
+
+
+<p id="visitorStats"></p>
+
+
+</div>
+
+
+
+
+
+
+<div id="saleBox" class="card hidden">
+
+
+<h3>🧾 ثبت فروش</h3>
+
+
+<input id="customer" placeholder="نام مشتری">
+
+
+<input id="product" placeholder="محصول">
+
+
+<input id="amount" placeholder="مبلغ">
+
+
+<input id="saleDate" type="date">
+
+
+<button onclick="saveSale()">
+
+ثبت فروش
+
+</button>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<div id="adminPage" class="box hidden">
+
+
+<button onclick="back()">⬅ برگشت</button>
+
+
+<h2>👑 داشبورد مدیریت</h2>
+
+
+<input id="adminPass" placeholder="رمز مدیر">
+
+
+<button onclick="loginAdmin()">
+
+ورود
+
+</button>
+
+
+
+
+
+
+
+<div id="dashboard" class="hidden">
+
+
+
+<h3>📊 آمار کلی</h3>
+
+
+<div class="stats">
+
+
+<div>
+
+فروش کل
+
+<br>
+
+<span id="totalSale">
+
+0
+
+</span>
+
+</div>
+
+
+
+<div>
+
+تعداد فروش
+
+<br>
+
+<span id="saleCount">
+
+0
+
+</span>
+
+</div>
+
+
+
+<div>
+
+تعداد ویزیتور
+
+<br>
+
+<span id="visitorCount">
+
+0
+
+</span>
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<h3>➕ ساخت ویزیتور</h3>
+
+
+<input id="newName" placeholder="نام">
+
+
+<input id="newPass" placeholder="رمز">
+
+
+<input id="newImg" placeholder="لینک عکس">
+
+
+<button onclick="addVisitor()">
+
+ساخت
+
+</button>
+
+
+
+
+
+
+
+<h3>👥 مدیریت ویزیتورها</h3>
+
+
+<div id="usersList"></div>
+
+
+
+
+
+
+
+
+<h3>🏆 رتبه‌بندی</h3>
+
+
+<div id="ranking"></div>
+
+
+
+
+
+
+
+<h3>📦 محصولات</h3>
+
+
+<input id="productName" placeholder="نام محصول">
+
+
+<input id="productPrice" placeholder="قیمت">
+
+
+<button onclick="addProduct()">
+
+افزودن محصول
+
+</button>
+
+
+
+<div id="productsList"></div>
+
+
+
+
+
+
+
+<h3>📈 نمودار فروش</h3>
+
+
+<canvas id="chart"></canvas>
+
+
+
+
+
+
+
+
+<h3>🧾 گزارش فروش</h3>
+
+
+<div id="reports"></div>
+
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<script src="data.js"></script>
+
+<script src="products.js"></script>
+
+<script src="dashboard.js"></script>
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+</html>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
